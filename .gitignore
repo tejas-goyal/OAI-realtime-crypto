@@ -1,0 +1,49 @@
+# Data (large files)
+data/raw/
+data/processed/
+*.ndjson
+*.parquet
+*.csv
+mlruns/
+
+# Secrets
+.env
+cdp_api_key.json
+
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+.venv/
+venv/
+
+# Docker volumes
+docker/kafka_data/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+
+# Notebooks checkpoints
+.ipynb_checkpoints/
+
+# Handoff large files
+handoff/data_raw_slice/
+handoff/predictions.csv
+
+# Generated reports (large HTML)
+reports/evidently/*.html
+reports/evidently/*.json
+
+# Executed notebook (large)
+notebooks/eda_executed.ipynb
+
+# Submission zip
+*.zip
+
+# Example compose (not part of project)
+docker-compose-example-kraft.yml

@@ -1,0 +1,19 @@
+kafka:
+  bootstrap_servers: "localhost:9094"
+  topics:
+    raw: "ticks.raw"
+    features: "ticks.features"
+
+coinbase:
+  ws_url: "wss://advanced-trade-ws.coinbase.com"
+  pairs:
+    - "BTC-USD"
+
+features:
+  window_sizes: [30, 60, 300]
+  horizon: 60
+  threshold: null  # set after EDA (Milestone 2)
+
+mlflow:
+  tracking_uri: "http://localhost:5001"
+  experiment_name: "crypto-volatility"

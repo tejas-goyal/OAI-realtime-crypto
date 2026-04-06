@@ -1,0 +1,1 @@
+{"model": "z-score", "feature": "return_vol_60s", "z_threshold": 1.0, "mu": 3.115089757470834e-05, "sigma": 1.442572311296369e-05}
